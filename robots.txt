@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://jhonel54.github.io/dj-yoes/sitemap.xml
